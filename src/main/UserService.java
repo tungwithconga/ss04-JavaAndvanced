@@ -1,0 +1,17 @@
+package main;
+
+public class UserService {
+
+    public boolean checkRegistrationAge(int age) {
+
+        if (age < 0) {
+            throw new IllegalArgumentException("Tuổi kh thể nhỏ hơn nữa");
+        }
+
+        if (age >= 18) {
+            return true;
+        }
+
+        return false;
+    }
+}
